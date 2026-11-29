@@ -1,22 +1,23 @@
 {
   "schema": 1,
-  "date": "2026-11-21",
-  "season": "ordinary",
+  "date": "2028-01-03",
+  "season": "christmas",
   "color": "white",
-  "rank": "memorial",
-  "celebration": "The Presentation of the Blessed Virgin Mary",
+  "rank": "weekday",
+  "celebration": "January 3",
   "all_celebrations": [
-    "The Presentation of the Blessed Virgin Mary"
+    "January 3",
+    "The Most Holy Name of Jesus"
   ],
   "subject": {
-    "id": "presentation-of-the-blessed-virgin-mary",
+    "id": "most-holy-name-of-jesus",
     "kind": "feast",
-    "name": "The Presentation of the Blessed Virgin Mary",
+    "name": "The Most Holy Name of Jesus",
     "subtitle": "",
     "blurb": "",
     "notification": "",
-    "is_fallback": false,
-    "source": "proper"
+    "is_fallback": true,
+    "source": "optional"
   },
   "image": {
     "credit": "Generated liturgical colour plate",
