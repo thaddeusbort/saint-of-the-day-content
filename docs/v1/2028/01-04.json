@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "date": "2026-11-22",
-  "season": "ordinary",
+  "date": "2028-01-04",
+  "season": "christmas",
   "color": "white",
-  "rank": "solemnity",
-  "celebration": "Our Lord Jesus Christ, King of the Universe",
+  "rank": "weekday",
+  "celebration": "January 4",
   "all_celebrations": [
-    "Our Lord Jesus Christ, King of the Universe"
+    "January 4"
   ],
   "subject": {
-    "id": "our-lord-jesus-christ-king-of-the-universe",
+    "id": "christmas-time-january-4",
     "kind": "day",
-    "name": "Our Lord Jesus Christ, King of the Universe",
+    "name": "January 4",
     "subtitle": "",
     "blurb": "",
     "notification": "",
