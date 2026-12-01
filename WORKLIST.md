@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-11-30 | saint | `andrew-apostle` | Saint Andrew, Apostle | feast | red |
 | 2026-12-01 | day | `advent-1-tuesday` | Tuesday of the first week of Advent | weekday | violet |
 | 2026-12-02 | day | `advent-1-wednesday` | Wednesday of the first week of Advent | weekday | violet |
 | 2026-12-03 | saint | `francis-xavier-priest` | Saint Francis Xavier, Priest | memorial | white |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-01-26 | saint | `timothy-of-ephesus-and-titus-of-crete-bishops` | Saints Timothy and Titus, Bishops | memorial | white |
 | 2027-01-27 | saint | `angela-merici-virgin` | Saint Angela Merici, Virgin | weekday | green |
 | 2027-01-28 | saint | `thomas-aquinas-priest` | Saint Thomas Aquinas, Priest and Doctor of the Church | memorial | white |
+| 2027-01-29 | day | `ordinary-time-3-friday` | Friday of the third week of Ordinary Time | weekday | green |
