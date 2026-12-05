@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "date": "2026-11-27",
-  "season": "ordinary",
-  "color": "green",
-  "rank": "weekday",
-  "celebration": "Friday of the thirty-fourth week of Ordinary Time",
+  "date": "2028-01-09",
+  "season": "christmas",
+  "color": "white",
+  "rank": "feast",
+  "celebration": "The Baptism of the Lord",
   "all_celebrations": [
-    "Friday of the thirty-fourth week of Ordinary Time"
+    "The Baptism of the Lord"
   ],
   "subject": {
-    "id": "ordinary-time-34-friday",
+    "id": "baptism-of-the-lord",
     "kind": "day",
-    "name": "Friday of the thirty-fourth week of Ordinary Time",
+    "name": "The Baptism of the Lord",
     "subtitle": "",
     "blurb": "",
     "notification": "",
@@ -27,17 +27,17 @@
       {
         "w": 1440,
         "h": 3200,
-        "url": "img/fallback-green-1440x3200.jpg"
+        "url": "img/fallback-white-1440x3200.jpg"
       },
       {
         "w": 1260,
         "h": 2800,
-        "url": "img/fallback-green-1260x2800.jpg"
+        "url": "img/fallback-white-1260x2800.jpg"
       },
       {
         "w": 1080,
         "h": 2400,
-        "url": "img/fallback-green-1080x2400.jpg"
+        "url": "img/fallback-white-1080x2400.jpg"
       }
     ]
   }

@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | saint | `john-damascene-priest` | Saint John Damascene, Priest and Doctor of the Church | weekday | violet |
 | 2026-12-05 | day | `advent-1-saturday` | Saturday of the first week of Advent | weekday | violet |
 | 2026-12-06 | day | `advent-2-sunday` | second Sunday of Advent | sunday | violet |
 | 2026-12-07 | saint | `ambrose-of-milan-bishop` | Saint Ambrose, Bishop and Doctor of the Church | memorial | white |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-01-30 | day | `ordinary-time-3-saturday` | Saturday of the third week of Ordinary Time | weekday | green |
 | 2027-01-31 | day | `ordinary-time-4-sunday` | fourth Sunday in Ordinary Time | sunday | green |
 | 2027-02-01 | day | `ordinary-time-4-monday` | Monday of the fourth week of Ordinary Time | weekday | green |
+| 2027-02-02 | saint | `presentation-of-the-lord` | The Presentation of the Lord | feast | white |
