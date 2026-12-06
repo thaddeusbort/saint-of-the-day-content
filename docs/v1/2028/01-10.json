@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "date": "2026-11-28",
+  "date": "2028-01-10",
   "season": "ordinary",
   "color": "green",
   "rank": "weekday",
-  "celebration": "Saturday of the thirty-fourth week of Ordinary Time",
+  "celebration": "Monday of the first week of Ordinary Time",
   "all_celebrations": [
-    "Saturday of the thirty-fourth week of Ordinary Time"
+    "Monday of the first week of Ordinary Time"
   ],
   "subject": {
-    "id": "ordinary-time-34-saturday",
+    "id": "ordinary-time-1-monday",
     "kind": "day",
-    "name": "Saturday of the thirty-fourth week of Ordinary Time",
+    "name": "Monday of the first week of Ordinary Time",
     "subtitle": "",
     "blurb": "",
     "notification": "",
