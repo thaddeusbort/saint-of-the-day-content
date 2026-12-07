@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-06 | day | `advent-2-sunday` | second Sunday of Advent | sunday | violet |
 | 2026-12-07 | saint | `ambrose-of-milan-bishop` | Saint Ambrose, Bishop and Doctor of the Church | memorial | white |
 | 2026-12-08 | saint | `immaculate-conception-of-the-blessed-virgin-mary` | The Immaculate Conception of the Blessed Virgin Mary | solemnity | white |
 | 2026-12-09 | saint | `juan-diego-cuauhtlatoatzin` | Saint Juan Diego Cuauhtlatoatzin | weekday | violet |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-01 | day | `ordinary-time-4-monday` | Monday of the fourth week of Ordinary Time | weekday | green |
 | 2027-02-02 | saint | `presentation-of-the-lord` | The Presentation of the Lord | feast | white |
 | 2027-02-03 | saint | `blaise-of-sebaste-bishop` | Saint Blaise, Bishop and Martyr | weekday | green |
+| 2027-02-04 | day | `ordinary-time-4-thursday` | Thursday of the fourth week of Ordinary Time | weekday | green |
