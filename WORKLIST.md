@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 | saint | `immaculate-conception-of-the-blessed-virgin-mary` | The Immaculate Conception of the Blessed Virgin Mary | solemnity | white |
 | 2026-12-09 | saint | `juan-diego-cuauhtlatoatzin` | Saint Juan Diego Cuauhtlatoatzin | weekday | violet |
 | 2026-12-10 | saint | `our-lady-of-loreto` | Our Lady of Loreto | weekday | violet |
 | 2026-12-11 | saint | `damasus-i-pope` | Saint Damasus I, Pope | weekday | violet |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-03 | saint | `blaise-of-sebaste-bishop` | Saint Blaise, Bishop and Martyr | weekday | green |
 | 2027-02-04 | day | `ordinary-time-4-thursday` | Thursday of the fourth week of Ordinary Time | weekday | green |
 | 2027-02-05 | saint | `agatha-of-sicily-virgin` | Saint Agatha, Virgin and Martyr | memorial | red |
+| 2027-02-06 | saint | `paul-miki-and-companions-martyrs` | Saint Paul Miki and Companions, Martyrs | memorial | red |
