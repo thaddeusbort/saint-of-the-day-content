@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-10 | saint | `our-lady-of-loreto` | Our Lady of Loreto | weekday | violet |
 | 2026-12-11 | saint | `damasus-i-pope` | Saint Damasus I, Pope | weekday | violet |
 | 2026-12-12 | saint | `our-lady-of-guadalupe` | Our Lady of Guadalupe | weekday | violet |
 | 2026-12-13 | day | `advent-3-sunday` | third Sunday of Advent | sunday | rose |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-05 | saint | `agatha-of-sicily-virgin` | Saint Agatha, Virgin and Martyr | memorial | red |
 | 2027-02-06 | saint | `paul-miki-and-companions-martyrs` | Saint Paul Miki and Companions, Martyrs | memorial | red |
 | 2027-02-07 | day | `ordinary-time-5-sunday` | fifth Sunday in Ordinary Time | sunday | green |
+| 2027-02-08 | saint | `jerome-emiliani` | Saint Jerome Emiliani | weekday | green |
