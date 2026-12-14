@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-13 | day | `advent-3-sunday` | third Sunday of Advent | sunday | rose |
 | 2026-12-14 | saint | `john-of-the-cross-priest` | Saint John of the Cross, Priest and Doctor of the Church | memorial | white |
 | 2026-12-15 | day | `advent-3-tuesday` | Tuesday of the third week of Advent | weekday | violet |
 | 2026-12-16 | day | `advent-3-wednesday` | Wednesday of the third week of Advent | weekday | violet |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-08 | saint | `jerome-emiliani` | Saint Jerome Emiliani | weekday | green |
 | 2027-02-09 | day | `ordinary-time-5-tuesday` | Tuesday of the fifth week of Ordinary Time | weekday | green |
 | 2027-02-10 | day | `ash-wednesday` | Ash Wednesday | weekday | violet |
+| 2027-02-11 | saint | `our-lady-of-lourdes` | Our Lady of Lourdes | weekday | violet |
