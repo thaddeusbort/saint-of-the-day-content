@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | day | `advent-3-tuesday` | Tuesday of the third week of Advent | weekday | violet |
 | 2026-12-16 | day | `advent-3-wednesday` | Wednesday of the third week of Advent | weekday | violet |
 | 2026-12-17 | day | `advent-december-17` | December 17 | weekday | violet |
 | 2026-12-18 | day | `advent-december-18` | December 18 | weekday | violet |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-10 | day | `ash-wednesday` | Ash Wednesday | weekday | violet |
 | 2027-02-11 | saint | `our-lady-of-lourdes` | Our Lady of Lourdes | weekday | violet |
 | 2027-02-12 | day | `friday-after-ash-wednesday` | Friday after Ash Wednesday | weekday | violet |
+| 2027-02-13 | day | `saturday-after-ash-wednesday` | Saturday after Ash Wednesday | weekday | violet |
