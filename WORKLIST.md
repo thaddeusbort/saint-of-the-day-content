@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-19 | day | `advent-december-19` | December 19 | weekday | violet |
 | 2026-12-20 | day | `advent-4-sunday` | fourth Sunday of Advent | sunday | violet |
 | 2026-12-21 | saint | `peter-canisius-priest` | Saint Peter Canisius, Priest and Doctor of the Church | weekday | violet |
 | 2026-12-22 | day | `advent-december-22` | December 22 | weekday | violet |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-14 | day | `lent-1-sunday` | first Sunday of Lent | sunday | violet |
 | 2027-02-15 | day | `lent-1-monday` | Monday of the first week of Lent | weekday | violet |
 | 2027-02-16 | day | `lent-1-tuesday` | Tuesday of the first week of Lent | weekday | violet |
+| 2027-02-17 | saint | `seven-holy-founders-of-the-servite-order` | The Seven Holy Founders of the Servite Order | weekday | violet |
