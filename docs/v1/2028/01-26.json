@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "date": "2026-12-14",
-  "season": "advent",
+  "date": "2028-01-26",
+  "season": "ordinary",
   "color": "white",
   "rank": "memorial",
-  "celebration": "Saint John of the Cross, Priest and Doctor of the Church",
+  "celebration": "Saints Timothy and Titus, Bishops",
   "all_celebrations": [
-    "Saint John of the Cross, Priest and Doctor of the Church"
+    "Saints Timothy and Titus, Bishops"
   ],
   "subject": {
-    "id": "john-of-the-cross-priest",
+    "id": "timothy-of-ephesus-and-titus-of-crete-bishops",
     "kind": "saint",
-    "name": "Saint John of the Cross, Priest and Doctor of the Church",
+    "name": "Saints Timothy and Titus, Bishops",
     "subtitle": "",
     "blurb": "",
-    "notification": "Saint John of the Cross, Priest and Doctor of the Church, pray for us!",
+    "notification": "Saints Timothy and Titus, Bishops, pray for us!",
     "is_fallback": false,
     "source": "proper"
   },
