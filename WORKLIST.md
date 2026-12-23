@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-22 | day | `advent-december-22` | December 22 | weekday | violet |
 | 2026-12-23 | saint | `john-of-kanty-priest` | Saint John of Kanty, Priest | weekday | violet |
 | 2026-12-24 | day | `advent-december-24` | December 24 | weekday | violet |
 | 2026-12-25 | day | `nativity-of-the-lord` | The Nativity of the Lord (Christmas) | solemnity | white |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-17 | saint | `seven-holy-founders-of-the-servite-order` | The Seven Holy Founders of the Servite Order | weekday | violet |
 | 2027-02-18 | day | `lent-1-thursday` | Thursday of the first week of Lent | weekday | violet |
 | 2027-02-19 | day | `lent-1-friday` | Friday of the first week of Lent | weekday | violet |
+| 2027-02-20 | day | `lent-1-saturday` | Saturday of the first week of Lent | weekday | violet |
