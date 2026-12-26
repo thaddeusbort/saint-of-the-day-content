@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "date": "2026-12-18",
-  "season": "advent",
-  "color": "violet",
-  "rank": "weekday",
-  "celebration": "December 18",
+  "date": "2028-01-30",
+  "season": "ordinary",
+  "color": "green",
+  "rank": "sunday",
+  "celebration": "fourth Sunday in Ordinary Time",
   "all_celebrations": [
-    "December 18"
+    "fourth Sunday in Ordinary Time"
   ],
   "subject": {
-    "id": "advent-december-18",
+    "id": "ordinary-time-4-sunday",
     "kind": "day",
-    "name": "December 18",
+    "name": "fourth Sunday in Ordinary Time",
     "subtitle": "",
     "blurb": "",
     "notification": "",
@@ -27,17 +27,17 @@
       {
         "w": 1440,
         "h": 3200,
-        "url": "img/fallback-violet-1440x3200.jpg"
+        "url": "img/fallback-green-1440x3200.jpg"
       },
       {
         "w": 1260,
         "h": 2800,
-        "url": "img/fallback-violet-1260x2800.jpg"
+        "url": "img/fallback-green-1260x2800.jpg"
       },
       {
         "w": 1080,
         "h": 2400,
-        "url": "img/fallback-violet-1080x2400.jpg"
+        "url": "img/fallback-green-1080x2400.jpg"
       }
     ]
   }

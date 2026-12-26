@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-25 | day | `nativity-of-the-lord` | The Nativity of the Lord (Christmas) | solemnity | white |
 | 2026-12-26 | saint | `stephen-the-first-martyr` | Saint Stephen, the First Martyr | feast | red |
 | 2026-12-27 | day | `holy-family-of-jesus-mary-and-joseph` | The Holy Family of Jesus, Mary and Joseph | feast | white |
 | 2026-12-28 | saint | `holy-innocents-martyrs` | The Holy Innocents, Martyrs | feast | red |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-20 | day | `lent-1-saturday` | Saturday of the first week of Lent | weekday | violet |
 | 2027-02-21 | day | `lent-2-sunday` | second Sunday of Lent | sunday | violet |
 | 2027-02-22 | saint | `chair-of-saint-peter-the-apostle` | The Chair of Saint Peter the Apostle | feast | white |
+| 2027-02-23 | saint | `polycarp-of-smyrna-bishop` | Saint Polycarp, Bishop and Martyr | weekday | violet |
