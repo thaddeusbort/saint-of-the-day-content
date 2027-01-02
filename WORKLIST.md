@@ -10,7 +10,6 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 
 | Next date | Kind | Id | Subject | Rank | Colour |
 | --- | --- | --- | --- | --- | --- |
-| 2027-01-01 | day | `mary-mother-of-god` | The Octave Day of the Nativity of the Lord: Solemnity of Mary, the Holy Mother of God | solemnity | white |
 | 2027-01-02 | saint | `basil-the-great-and-gregory-nazianzen-bishops` | Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church | memorial | white |
 | 2027-01-03 | day | `second-sunday-after-christmas` | Second Sunday after the Nativity of the Lord | sunday | white |
 | 2027-01-04 | day | `christmas-time-january-4` | January 4 | weekday | white |
@@ -70,3 +69,4 @@ To claim one, add `saints/{id}.yaml` and `originals/{id}.jpg` — see
 | 2027-02-27 | saint | `gregory-of-narek-abbot` | Saint Gregory of Narek, Abbot and Doctor of the Church | weekday | violet |
 | 2027-02-28 | day | `lent-3-sunday` | third Sunday of Lent | sunday | violet |
 | 2027-03-01 | day | `lent-3-monday` | Monday of the third week of Lent | weekday | violet |
+| 2027-03-02 | day | `lent-3-tuesday` | Tuesday of the third week of Lent | weekday | violet |
